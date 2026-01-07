@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Judul Cerita -->
+        <TextView
+            android:id="@+id/txtTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Judul Cerita"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#BB86FC"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- Foto Cerita -->
+        <ImageView
+            android:id="@+id/imgStory"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="12dp"
+            android:src="@drawable/pantai"/>
+
+        <!-- Isi Cerita -->
+        <TextView
+            android:id="@+id/txtStory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Isi cerita lengkap ditampilkan di sini..."
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:lineSpacingExtra="4dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Input Komentar -->
+        <EditText
+            android:id="@+id/edtComment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tulis komentar (anonim)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#AAAAAA"
+            android:backgroundTint="#BB86FC"/>
+
+        <!-- Tombol Kirim -->
+        <Button
+            android:id="@+id/btnComment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kirim Komentar"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#BB86FC"
+            android:textColor="#000000"/>
+
+        <!-- Daftar Komentar -->
+        <TextView
+            android:id="@+id/txtComments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Komentar:\n"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="16dp"/>
+
+    </LinearLayout>
+</ScrollView>
